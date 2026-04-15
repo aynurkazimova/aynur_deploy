@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Şəhərlər — URBES</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html" class="nav-logo">URBES</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Ana Səhifə</a></li>
+      <li><a href="cities.html" style="color: var(--gold);">Şəhərlər</a></li>
+      <li><a href="index.html#haqqimizda">Haqqımızda</a></li>
+    </ul>
+  </nav>
+
+  <!-- Page Hero -->
+  <div class="page-hero">
+    <div class="page-hero-bg"></div>
+    <h1>Bütün<br><em style="color:var(--gold); font-family:'Cormorant Garamond',serif; font-style:italic;">Şəhərlər</em></h1>
+    <p>12 şəhər · 6 qitə · sonsuz macəra</p>
+  </div>
+
+  <!-- Filter Bar -->
+  <div class="filter-bar">
+    <button class="filter-btn active" data-filter="all">Hamısı</button>
+    <button class="filter-btn" data-filter="avropa">Avropa</button>
+    <button class="filter-btn" data-filter="asiya">Asiya</button>
+    <button class="filter-btn" data-filter="amerika">Amerika</button>
+    <button class="filter-btn" data-filter="yaxinsherq">Yaxın Şərq</button>
+    <button class="filter-btn" data-filter="afrikaokeyaniya">Afrika & Okeaniya</button>
+  </div>
+
+  <!-- Cities Full List -->
+  <section class="cities-list">
+    <div class="cities-list-grid">
+
+      <!-- Paris -->
+      <div class="city-item" data-continent="avropa">
+        <div class="city-item-badge">Avropa</div>
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80" alt="Paris" />
+        <div class="city-item-info">
+          <div class="city-item-continent">Fransa</div>
+          <div class="city-item-name">Paris</div>
+          <div class="city-item-country">Eyfel Qülləsi · Luvr · Montmartre</div>
+          <div class="city-item-desc">
+            "İşıq Şəhəri" olaraq tanınan Paris, incəsənət, moda və romantikanın dünya paytaxtıdır. 
+            Hər küçəsi tarixi, hər kafesi bir şeir olan bu şəhər heç vaxt unudulmur.
+          </div>
+        </div>
+      </div>
+
+      <!-- Tokyo -->
+      <div class="city-item" data-continent="asiya">
+        <div class="city-item-badge">Asiya</div>
+        <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80" alt="Tokyo" />
+        <div class="city-item-info">
+          <div class="city-item-continent">Yaponiya</div>
+          <div class="city-item-name">Tokyo</div>
+          <div class="city-item-country">Shibuya · Shinjuku · Akihabara</div>
+          <div class="city-item-desc">
+            Ənənə ilə müasirliyin mükəmməl birliyini yaşadan Tokyo, dünyanın ən böyük şəhərlərindən biridir. 
+            Neon işıqlarından Zen bağlarına qədər hər şey burada mövcuddur.
+          </div>
+        </div>
+      </div>
+
+      <!-- New York -->
+      <div class="city-item" data-continent="amerika">
+        <div class="city-item-badge">Amerika</div>
+        <img src="https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?w=800&q=80" alt="New York" />
+        <div class="city-item-info">
+          <div class="city-item-continent">ABŞ</div>
+          <div class="city-item-name">New York</div>
+          <div class="city-item-country">Manhattan · Brooklyn · Central Park</div>
+          <div class="city-item-desc">
+            "Böyük Alma" — dünyada heç bir şəhər bu enerji ilə müqayisə oluna bilməz. 
+            Azadlıq heykəlindən Broadway-ə, Times Square-dən Harlem-ə sonsuz keşmekeş.
+          </div>
+        </div>
+      </div>
+
+      <!-- London -->
+      <div class="city-item" data-continent="avropa">
+        <div class="city-item-badge">Avropa</div>
+        <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=800&q=80" alt="London" />
+        <div class="city-item-info">
+          <div class="city-item-continent">İngiltərə</div>
+          <div class="city-item-name">London</div>
+          <div class="city-item-country">Tower Bridge · Big Ben · Soho</div>
+          <div class="city-item-desc">
+            Min illik tarixi olan London, Britaniya imperiyasının canlı şahidi. 
+            Klassik qırmızı avtobuslardan çağdaş sənət qalerelərinə qədər hər şey burada mövcuddur.
+          </div>
+        </div>
+      </div>
+
+      <!-- Dubai -->
+      <div class="city-item" data-continent="yaxinsherq">
+        <div class="city-item-badge">Yaxın Şərq</div>
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&q=80" alt="Dubai" />
+        <div class="city-item-info">
+          <div class="city-item-continent">BƏƏ</div>
+          <div class="city-item-name">Dubai</div>
+          <div class="city-item-country">Burj Khalifa · Palm Island · Desert</div>
+          <div class="city-item-desc">
+            Səhrada bitmiş qızıl şəhər. Dubai insanlığın nə qədər uca qurmağa qadir olduğunun 
+            möhtəşəm sübutu — rekordlar şəhəri, rüyalar şəhəri.
+          </div>
+        </div>
+      </div>
+
+      <!-- Rome -->
+      <div class="city-item" data-continent="avropa">
+        <div class="city-item-badge">Avropa</div>
+        <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&q=80" alt="Rome" />
+        <div class="city-item-info">
+          <div class="city-item-continent">İtaliya</div>
+          <div class="city-item-name">Roma</div>
+          <div class="city-item-country">Kolesey · Vatican · Trevi Çeşməsi</div>
+          <div class="city-item-desc">
+            Əbədi şəhər. Roma-da hər daş 2000 illik tarixi daşıyır. 
+            Gladiatorların meydanından Papa sarayına qədər bu şəhər zamanın özüdür.
+          </div>
+        </div>
+      </div>
+
+      <!-- Barcelona -->
+      <div class="city-item" data-continent="avropa">
+        <div class="city-item-badge">Avropa</div>
+        <img src="https://images.unsplash.com/photo-1523531294919-4bcd7c65e216?w=800&q=80" alt="Barcelona" />
+        <div class="city-item-info">
+          <div class="city-item-continent">İspaniya</div>
+          <div class="city-item-name">Barselona</div>
+          <div class="city-item-country">Sagrada Familia · Las Ramblas · Gaudí</div>
+          <div class="city-item-desc">
+            Gaudinin möcüzəsi. Barselona Aralıq dənizinin sehrli enerjisini 
+            Kataloniya ruhunun qüruru ilə birləşdirir.
+          </div>
+        </div>
+      </div>
+
+      <!-- Istanbul -->
+      <div class="city-item" data-continent="avropa">
+        <div class="city-item-badge">Avropa / Asiya</div>
+        <img src="https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?w=800&q=80" alt="Istanbul" />
+        <div class="city-item-info">
+          <div class="city-item-continent">Türkiyə</div>
+          <div class="city-item-name">İstanbul</div>
+          <div class="city-item-country">Aya Sofya · Qrand Bazar · Boğaz</div>
+          <div class="city-item-desc">
+            İki qitənin qovşağındakı bu qədim şəhər Bizans, Osmanlı və müasir zamanı 
+            eyni nəfəsdə yaşadır. Boğazın rəngləri unudulmaz.
+          </div>
+        </div>
+      </div>
+
+      <!-- Sydney -->
+      <div class="city-item" data-continent="afrikaokeyaniya">
+        <div class="city-item-badge">Okeaniya</div>
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="Sydney" />
+        <div class="city-item-info">
+          <div class="city-item-continent">Avstraliya</div>
+          <div class="city-item-name">Sidney</div>
+          <div class="city-item-country">Opera Binası · Harbour Bridge · Bondi</div>
+          <div class="city-item-desc">
+            Cənub yarımkürəsinin incisi. Sidney məşhur Opera binası, 
+            gözəl körfəzi və sahil həyatı ilə dünyanın ən gözəl şəhərlərindən biridir.
+          </div>
+        </div>
+      </div>
+
+      <!-- Singapore -->
+      <div class="city-item" data-continent="asiya">
+        <div class="city-item-badge">Asiya</div>
+        <img src="https://images.unsplash.com/photo-1508964942454-1a56651d54ac?w=800&q=80" alt="Singapore" />
+        <div class="city-item-info">
+          <div class="city-item-continent">Sinqapur</div>
+          <div class="city-item-name">Sinqapur</div>
+          <div class="city-item-country">Gardens by Bay · Marina Bay · Sentosa</div>
+          <div class="city-item-desc">
+            Gələcəyin şəhəri bu gün mövcuddur. Sinqapur texnologiya, 
+            təbiət və çoxmədəniyyətin möcüzəvi birliyini əks etdirir.
+          </div>
+        </div>
+      </div>
+
+      <!-- Rio -->
+      <div class="city-item" data-continent="amerika">
+        <div class="city-item-badge">Amerika</div>
+        <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=800&q=80" alt="Rio" />
+        <div class="city-item-info">
+          <div class="city-item-continent">Braziliya</div>
+          <div class="city-item-name">Rio</div>
+          <div class="city-item-country">Karnival · Copacabana · Kristus Heykəli</div>
+          <div class="city-item-desc">
+            "Marvelous City" — Rio de Janeyro Braziliya ruhunun ən parlaq ifadəsidir. 
+            Dağlar, okean, samba və karnival — hamısı bir arada.
+          </div>
+        </div>
+      </div>
+
+      <!-- Cape Town -->
+      <div class="city-item" data-continent="afrikaokeyaniya">
+        <div class="city-item-badge">Afrika</div>
+        <img src="https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=800&q=80" alt="Cape Town" />
+        <div class="city-item-info">
+          <div class="city-item-continent">Cənubi Afrika</div>
+          <div class="city-item-name">Keyp Taun</div>
+          <div class="city-item-country">Table Mountain · V&A Waterfront · Boulders</div>
+          <div class="city-item-desc">
+            Ümid Burnunun kölgəsindəki bu möhtəşəm şəhər qaya, okean və 
+            canlı mədəniyyəti bir arada yaşadır. Afrikadakı ən gözəl şəhər.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo">URBES</div>
+        <p class="footer-desc">
+          Dünyanın ən möhtəşəm şəhərlərini kəşf etmək üçün hazırlanmış premium rəhbər. 
+          Hər şəhər — bir macəra, hər səyahət — bir xatirə.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Kəşf Et</h4>
+        <ul>
+          <li><a href="cities.html">Bütün Şəhərlər</a></li>
+          <li><a href="#" onclick="filterCities('avropa')">Avropa</a></li>
+          <li><a href="#" onclick="filterCities('asiya')">Asiya</a></li>
+          <li><a href="#" onclick="filterCities('amerika')">Amerika</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Əlaqə</h4>
+        <ul>
+          <li><a href="index.html#haqqimizda">Haqqımızda</a></li>
+          <li><a href="#">Bizimlə əlaqə</a></li>
+          <li><a href="#">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 URBES. Bütün hüquqlar qorunur.</p>
+      <p>Azərbaycan dilində hazırlanmışdır</p>
+    </div>
+  </footer>
+
+  <script>
+    // Custom Cursor
+    const cursor = document.getElementById('cursor');
+    const follower = document.getElementById('cursorFollower');
+    let mouseX = 0, mouseY = 0, followerX = 0, followerY = 0;
+
+    document.addEventListener('mousemove', e => {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+      cursor.style.transform = `translate(${mouseX - 4}px, ${mouseY - 4}px)`;
+    });
+
+    function animateFollower() {
+      followerX += (mouseX - followerX) * 0.12;
+      followerY += (mouseY - followerY) * 0.12;
+      follower.style.transform = `translate(${followerX - 16}px, ${followerY - 16}px)`;
+      requestAnimationFrame(animateFollower);
+    }
+    animateFollower();
+
+    // Filter logic
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cityItems = document.querySelectorAll('.city-item');
+
+    function filterCities(filter) {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      const matchBtn = document.querySelector(`[data-filter="${filter}"]`);
+      if (matchBtn) matchBtn.classList.add('active');
+
+      cityItems.forEach(item => {
+        if (filter === 'all' || item.dataset.continent === filter) {
+          item.classList.remove('hidden');
+          item.style.animation = 'fadeUp 0.5s ease forwards';
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterCities(btn.dataset.filter);
+      });
+    });
+
+    // Intersection Observer for fade-in
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }, i * 80);
+        }
+      });
+    }, { threshold: 0.05 });
+
+    cityItems.forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(24px)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>

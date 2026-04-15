@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>URBES — Dünyanın Ən Məşhur Şəhərləri</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html" class="nav-logo">URBES</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Ana Səhifə</a></li>
+      <li><a href="cities.html">Şəhərlər</a></li>
+      <li><a href="#haqqimizda">Haqqımızda</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <p class="hero-tag">Dünya şəhərləri — 2025 rəhbəri</p>
+    <h1>Dünyanın<br><em>Sirrli</em><br>Şəhərləri</h1>
+    <p class="hero-sub">
+      Yer kürəsinin ən möhtəşəm, ən həyatlı, ən unudulmaz<br>şəhərlərinə doğru bir səyahət.
+    </p>
+    <a href="cities.html" class="hero-cta">
+      Şəhərləri kəşf et
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M3 8H13M8 3l5 5-5 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+    <div class="scroll-line"><span>Aşağı dayan</span></div>
+  </section>
+
+  <!-- Stats Bar -->
+  <div class="stats-bar">
+    <div class="stat-item">
+      <div class="stat-number">12</div>
+      <div class="stat-label">Seçilmiş Şəhər</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">6</div>
+      <div class="stat-label">Qitə</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">50+</div>
+      <div class="stat-label">Maraq Nöqtəsi</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">∞</div>
+      <div class="stat-label">Macəra</div>
+    </div>
+  </div>
+
+  <!-- Cities Preview -->
+  <section class="cities-preview">
+    <div class="section-label">Öne Çıxan Şəhərlər</div>
+    <div class="cities-grid">
+
+      <a href="cities.html" class="city-card" style="text-decoration:none; color:inherit;">
+        <img class="city-card-img"
+          src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80"
+          alt="Paris" />
+        <div class="city-card-overlay">
+          <div class="city-card-number">01</div>
+          <div class="city-card-name">Paris</div>
+          <div class="city-card-country">Fransa</div>
+        </div>
+        <div class="city-card-arrow">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M2 7H12M7 2l5 5-5 5" stroke="#fff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </a>
+
+      <a href="cities.html" class="city-card" style="text-decoration:none; color:inherit;">
+        <img class="city-card-img"
+          src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&q=80"
+          alt="Tokyo" />
+        <div class="city-card-overlay">
+          <div class="city-card-number">02</div>
+          <div class="city-card-name">Tokyo</div>
+          <div class="city-card-country">Yaponiya</div>
+        </div>
+        <div class="city-card-arrow">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M2 7H12M7 2l5 5-5 5" stroke="#fff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </a>
+
+      <a href="cities.html" class="city-card" style="text-decoration:none; color:inherit;">
+        <img class="city-card-img"
+          src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=600&q=80"
+          alt="New York" />
+        <div class="city-card-overlay">
+          <div class="city-card-number">03</div>
+          <div class="city-card-name">New York</div>
+          <div class="city-card-country">ABŞ</div>
+        </div>
+        <div class="city-card-arrow">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M2 7H12M7 2l5 5-5 5" stroke="#fff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </a>
+
+      <a href="cities.html" class="city-card" style="text-decoration:none; color:inherit;">
+        <img class="city-card-img"
+          src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=600&q=80"
+          alt="London" />
+        <div class="city-card-overlay">
+          <div class="city-card-number">04</div>
+          <div class="city-card-name">London</div>
+          <div class="city-card-country">İngiltərə</div>
+        </div>
+        <div class="city-card-arrow">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M2 7H12M7 2l5 5-5 5" stroke="#fff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- Quote -->
+  <section class="quote-section" id="haqqimizda">
+    <blockquote>
+      Şəhərlər kitab kimidir — hər daşı bir tarixi,<br>hər küçəsi bir hekayəni gizlədir.
+    </blockquote>
+    <cite>— URBES Rəhbəri</cite>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo">URBES</div>
+        <p class="footer-desc">
+          Dünyanın ən möhtəşəm şəhərlərini kəşf etmək üçün hazırlanmış premium rəhbər. 
+          Hər şəhər — bir macəra, hər səyahət — bir xatirə.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Kəşf Et</h4>
+        <ul>
+          <li><a href="cities.html">Bütün Şəhərlər</a></li>
+          <li><a href="cities.html">Avropa</a></li>
+          <li><a href="cities.html">Asiya</a></li>
+          <li><a href="cities.html">Amerika</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Əlaqə</h4>
+        <ul>
+          <li><a href="#">Haqqımızda</a></li>
+          <li><a href="#">Bizimlə əlaqə</a></li>
+          <li><a href="#">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 URBES. Bütün hüquqlar qorunur.</p>
+      <p>Azərbaycan dilində hazırlanmışdır</p>
+    </div>
+  </footer>
+
+  <script>
+    // Custom Cursor
+    const cursor = document.getElementById('cursor');
+    const follower = document.getElementById('cursorFollower');
+    let mouseX = 0, mouseY = 0, followerX = 0, followerY = 0;
+
+    document.addEventListener('mousemove', e => {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+      cursor.style.transform = `translate(${mouseX - 4}px, ${mouseY - 4}px)`;
+    });
+
+    function animateFollower() {
+      followerX += (mouseX - followerX) * 0.12;
+      followerY += (mouseY - followerY) *.12;
+      follower.style.transform = `translate(${followerX - 16}px, ${followerY - 16}px)`;
+      requestAnimationFrame(animateFollower);
+    }
+    animateFollower();
+
+    // Hover effect on links/cards
+    document.querySelectorAll('a, button, .city-card').forEach(el => {
+      el.addEventListener('mouseenter', () => {
+        cursor.style.transform += ' scale(2)';
+        follower.style.transform += ' scale(1.5)';
+        follower.style.background = 'rgba(201,168,76,0.1)';
+      });
+      el.addEventListener('mouseleave', () => {
+        follower.style.background = 'transparent';
+      });
+    });
+
+    // Intersection Observer for fade-in
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.city-card, .stat-item').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity 0.7s ease, transform 0.7s ease';
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
